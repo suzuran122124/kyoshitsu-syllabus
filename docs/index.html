@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f5f6">
+  <title>教室シラバス</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="data/rooms.js"></script>
+  <script defer src="data/syllabus.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="site-name" href="#/">教室シラバス</a>
+      <span class="site-context">2026年度 秋学期 <span aria-hidden="true">｜</span> 法政大学（非公式）</span>
+    </div>
+  </header>
+  <div class="container page">
+    <nav id="breadcrumbs" class="breadcrumbs" aria-label="現在のページ"></nav>
+    <main id="main" tabindex="-1"></main>
+  </div>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>本サイトは法政大学のシラバス情報をもとに作成した非公式サイトです。表示内容はシラバス上の授業予定に基づくものであり、実際の教室利用状況を保証するものではありません。教室変更、補講、試験、その他の利用予定については大学の公式情報をご確認ください。</p>
+      <p id="updated"></p>
+    </div>
+  </footer>
+  <img class="mascot" src="assets/ecopyon.jpg" alt="" aria-hidden="true">
+  <dialog id="room-dialog" aria-labelledby="dialog-title"></dialog>
+  <noscript><p>検索機能を利用するにはJavaScriptを有効にしてください。</p></noscript>
+</body>
+</html>
